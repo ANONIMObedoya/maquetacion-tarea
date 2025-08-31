@@ -1,0 +1,55 @@
+body{
+    overflow: hidden;
+}
+
+.container-general {
+    width: 500px;
+    height: 430px;
+    background-color: #444;
+    margin: 80px auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.container-fila {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    margin: 20px;
+    width: 100%;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.container-hijo-1,
+.container-hijo-5 {
+    height: 100px;
+    width: 100%;
+    background-color: blue;
+    border-radius: 10px;
+    color: #fff;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.container-hijo-2,
+.container-hijo-3,
+.container-hijo-4 {
+    height: 190px;
+    width: 150px;
+    background-color: blue;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
